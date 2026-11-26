@@ -1,0 +1,99 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial;
+    margin: 0;
+    padding: 10px;
+}
+
+.top-text {
+    color: #cccccc;
+    font-size: 18px;
+    margin-left: 50px;
+}
+
+.container {
+    background-color: white;
+    width: 80%;
+    margin: auto;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.shawarma {
+    width: 427px;
+    height: 233px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.salad {
+    width: 357px;
+    height: 196px;
+    object-fit: cover;
+    display: block;
+}
+
+.content {
+    display: flex;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.ingredients {
+    width: 38%;
+}
+
+.instuktion {
+    width: 62%;
+}
+
+h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.ingredients p {
+    font-size: 10px;
+    color: #777777;
+}
+
+ul {
+    padding-left: 15px;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+li a {
+    color: black;
+    text-decoration: none;
+}
+
+li a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+h4 {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.instuktion p {
+    font-size: 10px;
+    line-height: 1.5;
+    margin-top: 0;
+}
+
+footer {
+    width: 80%;
+    margin: 15px auto;
+    font-size: 10px;
+    color: #888888;
+}
